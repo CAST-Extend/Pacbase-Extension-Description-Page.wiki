@@ -345,7 +345,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image ac:height="250">
-                  <ri:attachment ri:filename="image2017-2-9 14:21:28.png"/>
+     <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014:21:28.png"/>
                 </ac:image>
               </p>
             </div>
