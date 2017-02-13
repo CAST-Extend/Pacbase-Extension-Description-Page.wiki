@@ -1,3 +1,4 @@
+ <h1>Pacbase Extension Description</h1>
 <div class="view">
   <div class="wiki-content group">
     <div class="toc-macro rbtoc1429708166359">
