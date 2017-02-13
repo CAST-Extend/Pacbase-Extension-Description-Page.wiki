@@ -522,10 +522,10 @@
             <span>7.0.x (all, provided KB is on Oracle)</span>
           </td>
           <td colspan="1">
-            <strong>03 - jan - 2014</strong>
+            <strong>3rd Jan 2014</strong>
           </td>
           <td colspan="1">
-            <strong>latest</strong>
+            
           </td>
           <td colspan="1">
             <span></span>
