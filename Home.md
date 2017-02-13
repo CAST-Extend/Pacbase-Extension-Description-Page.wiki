@@ -830,7 +830,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
     <h2>5.4 Quality Rules</h2>
     <p>
       <ac:image>
-        <ri:attachment ri:filename="image2017-2-8 15:25:10.png"/>
+        <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-8%2015_25_10.png" />
       </ac:image>
     </p>
     <h1>6. Known Limitations</h1>
