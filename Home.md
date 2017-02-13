@@ -374,6 +374,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image ac:height="250">
+[[image2017-2-9 14_23_43]]
                   <ri:attachment ri:filename="image2017-2-9 14:23:43.png"/>
                 </ac:image>
               </p>
