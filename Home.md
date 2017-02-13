@@ -1,4 +1,3 @@
-Welcome to the Pacbase-Extension-Description-Page wiki!
 <div class="view">
   <div class="wiki-content group">
     <div class="toc-macro rbtoc1429708166359">
