@@ -138,15 +138,15 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
           <tr>
             <td>Pacbase</td>
             <td colspan="1"> </td>
-            <td colspan="1"> <ac:emoticon ac:name="tick"/>
+            <td colspan="1"> <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
             </td>
             <td colspan="1" style="text-align: center;">
-              <ac:emoticon ac:name="cross"/>
+              <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/error.png" />
             </td>
-            <td colspan="1"> <ac:emoticon ac:name="tick"/>
+            <td colspan="1"> <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
             </td>
             <td colspan="1" style="text-align: center;">
-              <ac:emoticon ac:name="tick"/>
+              <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
             </td>
           </tr>
         </tbody>
