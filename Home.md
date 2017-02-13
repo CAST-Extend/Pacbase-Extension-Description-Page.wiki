@@ -374,7 +374,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image ac:height="250">
-[[Pacbase-Extension-Description-Page/image2017-2-9 14_23_43.png |alt=test]]
+[[https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_23_43.png|alt=test]]
                   <ri:attachment ri:filename="https://github.com/CAST-Extend/com.castsoftware.uc.apachetiles/blob/master/ApacheTiles_sample_view_Enlighten.jpgPacbase-Extension-Description-Page/image2017-2-9 14_23_43.png"/>
                 </ac:image>
               </p>
