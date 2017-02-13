@@ -39,7 +39,7 @@
           <td>1.0.0</td>
           <td>
             <div class="content-wrapper">
-              <time datetime="2017-02-06"/> </div>
+              6th Feb 2017</div>
           </td>
           <td>Base Version</td>
         </tr>
