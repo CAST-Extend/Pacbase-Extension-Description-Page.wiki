@@ -601,7 +601,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:0:14.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_0_14.png" />
                 </ac:image>
               </p>
             </div>
@@ -613,7 +613,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:0:31.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_0_31.png" />
                 </ac:image>
               </p>
             </div>
@@ -625,7 +625,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:0:47.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_0_47.png" />
                 </ac:image>
               </p>
             </div>
@@ -637,7 +637,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:1:2.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_1_2.png" />
                 </ac:image>
               </p>
             </div>
@@ -649,7 +649,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:1:16.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_1_16.png" />
                 </ac:image>
               </p>
             </div>
@@ -661,7 +661,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:1:29.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_1_29.png" />
                 </ac:image>
               </p>
             </div>
@@ -673,7 +673,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:1:45.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_1_45.png" />
                 </ac:image>
               </p>
             </div>
@@ -685,7 +685,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:1:59.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_1_59.png" />
                 </ac:image>
               </p>
             </div>
@@ -697,7 +697,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:2:14.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_2_14.png" />
                 </ac:image>
               </p>
             </div>
@@ -709,7 +709,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:2:25.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_2_25.png" />
                 </ac:image>
               </p>
             </div>
@@ -721,7 +721,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:2:39.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_2_39.png" />
                 </ac:image>
               </p>
             </div>
@@ -733,7 +733,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:2:51.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_2_51.png" />
                 </ac:image>
               </p>
             </div>
@@ -745,7 +745,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:3:4.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_3_4.png" />
                 </ac:image>
               </p>
             </div>
@@ -757,7 +757,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:3:15.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_3_15.png" />
                 </ac:image>
               </p>
             </div>
@@ -769,7 +769,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:3:24.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_3_24.png" />
                 </ac:image>
               </p>
             </div>
@@ -781,7 +781,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <ri:attachment ri:filename="image2017-2-6 13:3:33.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2013_3_33.png" />
                 </ac:image>
               </p>
             </div>
