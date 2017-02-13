@@ -312,7 +312,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
     <p>select UA_FALSE_LINKS_I();<br/>select UA_FALSE_LINKS_II();<br/>select UA_FALSE_LINKS_III();<br/>select PACB_ADD_DYNAMIC_LINKS();<br/>select PACB_DEL_CIRCULAR_LINKS();<br/>select PACB_DEL_DYNAMIC_LINKS();<br/>/</p>
     <p>
       <ac:image ac:height="250">
-<img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014:18:30.png"/>
+<img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_18_30.png"/>
       </ac:image>
     </p>
     <p>
