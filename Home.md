@@ -517,9 +517,7 @@
         <tr>
           <td colspan="1">
             <strong>
-              <a href="https://confluence.castsoftware.com/download/attachments/731972532/Pacbase_v3.0.3_2014-01-03.rar?version=1&amp;modificationDate=1449069617757&amp;api=v2">
-                <u>v3.0.3</u>
-              </a>
+              <u>v3.0.3</u>
             </strong>
           </td>
           <td colspan="1">
