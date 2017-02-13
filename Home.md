@@ -516,9 +516,7 @@
         </tr>
         <tr>
           <td colspan="1">
-            <strong>
-              <u>v3.0.3</u>
-            </strong>
+              v3.0.3
           </td>
           <td colspan="1">
             <span>7.0.x (all, provided KB is on Oracle)</span>
