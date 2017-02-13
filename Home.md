@@ -343,8 +343,9 @@
           <td>
             <div class="content-wrapper">
               <p>
-                <ac:image ac:height="250">
-     <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_21_28.png"/>
+                <ac:image ac:height="550">
+< a href="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_21_28.png">
+     <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_21_28.png"/></a>
                 </ac:image>
               </p>
             </div>
