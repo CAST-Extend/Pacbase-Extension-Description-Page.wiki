@@ -178,14 +178,14 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
         <tr>
           <td colspan="1">7.3.x Where X&gt;=7.3.6</td>
           <td colspan="1" style="text-align: center;">
-            <ac:emoticon ac:name="tick"/>
+            <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
           </td>
           <td colspan="1">Current (1.0.0 base version)</td>
         </tr>
         <tr>
           <td colspan="1">8.x</td>
           <td colspan="1" style="text-align: center;">
-            <ac:emoticon ac:name="tick"/>
+            <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
           </td>
           <td colspan="1">Current (1.0.0 base version)</td>
         </tr>
@@ -194,7 +194,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <p>Quality Rules</p>
           </td>
           <td colspan="1" style="text-align: center;">
-            <ac:emoticon ac:name="tick"/>
+            <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
           </td>
           <td colspan="1">Current (1.0.0 base version)</td>
         </tr>
@@ -243,7 +243,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <td style="text-align: left;"> </td>
             <td colspan="1" style="text-align: left;">
               <span style="color: rgb(255,153,0);">
-                <ac:emoticon ac:name="warning"/> WARNING – no recent reported usage of the Filed Extension</span>
+                <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/warning.png" /> WARNING – no recent reported usage of the Filed Extension</span>
             </td>
           </tr>
         </tbody>
@@ -258,7 +258,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
       <tbody>
         <tr>
           <td>
-            <ac:emoticon ac:name="tick"/>
+            <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/check.png" />
           </td>
           <td>An installation of any compatible release of CAST AIP (see table above)</td>
         </tr>
