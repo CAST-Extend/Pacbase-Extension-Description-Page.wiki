@@ -344,7 +344,7 @@
             <div class="content-wrapper">
               <p>
                 <ac:image ac:height="550">
-< a href="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_21_28.png">
+<a href="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_21_28.png">
      <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_21_28.png"/></a>
                 </ac:image>
               </p>
@@ -373,7 +373,7 @@
           <td colspan="1">
             <div class="content-wrapper">
               <p>
-                <ac:image ac:height="250">
+                <ac:image ac:height="550">
                   <a href="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_23_43.png"><img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_23_43.png" href="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-9%2014_23_43.png" /> </a>
                 </ac:image>
               </p>
