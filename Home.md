@@ -502,10 +502,10 @@
       </thead>
       <tbody>
         <tr>
-          <td colspan="1">TBD</td>
+          <td colspan="1">V1.0.0</td>
           <td colspan="1">8.1 &amp; 8.2</td>
-          <td colspan="1">Q4 2016</td>
-          <td colspan="1">planned migration of diags SQL procedures to CSS</td>
+          <td colspan="1">6th Feb 2017</td>
+          <td colspan="1">Migration of diags SQL procedures from Oracle to CSS is completed. The UA is converted into Extension and is based on UA V3.0.3</td>
           <td colspan="1"> </td>
           <td colspan="1">
             <ul>
@@ -530,7 +530,7 @@
             <strong>latest</strong>
           </td>
           <td colspan="1">
-            <span>doc need an update for 7.0.x</span>
+            <span></span>
           </td>
           <td colspan="1">
             <ul>
