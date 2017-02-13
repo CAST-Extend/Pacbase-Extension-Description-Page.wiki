@@ -589,7 +589,7 @@ Welcome to the Pacbase-Extension-Description-Page wiki!
             <div class="content-wrapper">
               <p>
                 <ac:image>
-                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2012:59:55.png"/>
+                  <img src="https://github.com/CAST-Extend/Pacbase-Extension-Description-Page/blob/master/image2017-2-6%2012_59_55.png"/>
                 </ac:image>
               </p>
             </div>
