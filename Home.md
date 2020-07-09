@@ -200,6 +200,10 @@
         </tr>
       </tbody>
     </table>
+<p>
+<b>CAST AIP Console Compatibility: </b>
+Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet.
+</p>
     <h2>2.2 Other technology compatibility</h2>
     <p class="wiki-content group">No additional information available</p>
     <p class="wiki-content group"> </p>
